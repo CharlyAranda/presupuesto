@@ -10,4 +10,5 @@ export default defineConfig({
       },
     }),
   ],
+  base: '/presupuesto/', // <- clave para GitHub Pages
 })
